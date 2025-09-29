@@ -24,13 +24,14 @@ public class ChatBotView extends Composite<VerticalLayout> {
     private final ChatService chatService;
     private final MessageList messageList;
     private final String chatId = UUID.randomUUID().toString();
+    private final Scroller scroller;
 
     public ChatBotView(ChatService chatService) {
         this.chatService = chatService;
 
         //Create a scrolling MessageList
         messageList = new MessageList();
-        var scroller = new Scroller(messageList);
+        scroller = new Scroller(messageList);
         scroller.setHeightFull();
         getContent().addAndExpand(scroller);
 
@@ -56,10 +57,16 @@ public class ChatBotView extends Composite<VerticalLayout> {
         //append a response message to the existing UI
         var userPrompt = submitEvent.getValue();
         var uiOptional = submitEvent.getSource().getUI();
-        uiOptional.ifPresent(ui -> chatService.chatStream(userPrompt, chatId)
-                .subscribe(token ->
-                        ui.access(() ->
-                                responseMessage.appendText(token))));
+        uiOptional.ifPresent(ui -> {
+            // Add streaming class when starting to stream
+            ui.access(() -> scroller.addClassName("streaming"));
 
+            chatService.chatStream(userPrompt, chatId)
+                    .subscribe(
+                            token -> ui.access(() -> responseMessage.appendText(token)),
+                            error -> ui.access(() -> scroller.removeClassName("streaming")),
+                            () -> ui.access(() -> scroller.removeClassName("streaming"))
+                    );
+        });
     }
 }

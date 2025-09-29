@@ -4,16 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3c43daba-dc40-4be1-839a-699ef2751abf" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/vaadin/example/ChatBotView.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/vaadin/example/ChatService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+    <list default="true" id="3c43daba-dc40-4be1-839a-699ef2751abf" name="Changes" comment="Replace Vaadin's default sample UI with ChatBot UI integrated with Spring AI DeepSeek. Add `ChatBotView`, `ChatService`, and required dependencies. Remove unused `GreetService` and `MainView`. Update application properties and POM.">
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/vaadin/example/MainLayout.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/vaadin/example/Application.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/vaadin/example/Application.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/vaadin/example/GreetService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/org/vaadin/example/MainView.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/frontend/themes/my-theme/styles.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/frontend/themes/my-theme/styles.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/vaadin/example/ChatBotView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/vaadin/example/ChatBotView.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,12 +33,12 @@
     &quot;assignee&quot;: &quot;LiveNathan&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "git@github.com:LiveNathan/quick-start-ai-chat.git",
-    "accountId": "f3ac8a71-2d5c-407c-a1bf-a03f5bb5a2ee"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;git@github.com:LiveNathan/quick-start-ai-chat.git&quot;,
+    &quot;accountId&quot;: &quot;f3ac8a71-2d5c-407c-a1bf-a03f5bb5a2ee&quot;
   }
-}]]></component>
+}</component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -53,6 +50,9 @@
   &quot;associatedIndex&quot;: 8
 }</component>
   <component name="ProjectId" id="33LJPNYUGpeIBJRqY7uA6G0oolz" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -76,6 +76,9 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
@@ -172,11 +175,29 @@
       <option name="presentableId" value="Default" />
       <updated>1759090396354</updated>
       <workItem from="1759090398886" duration="973000" />
-      <workItem from="1759100426264" duration="403000" />
+      <workItem from="1759100426264" duration="823000" />
+      <workItem from="1759158599273" duration="1307000" />
     </task>
+    <task id="LOCAL-00001" summary="Replace Vaadin's default sample UI with ChatBot UI integrated with Spring AI DeepSeek. Add `ChatBotView`, `ChatService`, and required dependencies. Remove unused `GreetService` and `MainView`. Update application properties and POM.">
+      <option name="closed" value="true" />
+      <created>1759100905307</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1759100905307</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="false" />
+    <option name="CHECK_NEW_TODO" value="false" />
+    <MESSAGE value="Replace Vaadin's default sample UI with ChatBot UI integrated with Spring AI DeepSeek. Add `ChatBotView`, `ChatService`, and required dependencies. Remove unused `GreetService` and `MainView`. Update application properties and POM." />
+    <option name="LAST_COMMIT_MESSAGE" value="Replace Vaadin's default sample UI with ChatBot UI integrated with Spring AI DeepSeek. Add `ChatBotView`, `ChatService`, and required dependencies. Remove unused `GreetService` and `MainView`. Update application properties and POM." />
+    <option name="REFORMAT_BEFORE_PROJECT_COMMIT" value="true" />
+    <option name="REARRANGE_BEFORE_PROJECT_COMMIT" value="true" />
   </component>
 </project>
